@@ -1,4 +1,4 @@
-# Pet Hotel & Grooming
+# Pet Hotel 
 
 Pet Hotel adalah Aplikasi web manajemen penitipan hewan peliharaan dan layanan grooming berbasis Laravel.
 
