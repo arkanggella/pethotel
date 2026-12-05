@@ -16,7 +16,7 @@ Sistem ini dirancang untuk membantu pengelolaan data pemilik, data hewan, serta 
 6. **CHECKOUT**: digunakan untuk mengakses proses checkout reservasi.
 
 ## Teknologi
-PHP 8.2+, Laravel 11/12, Blade, Bootstrap 5.3 (CDN, butuh internet), MySQL/MariaDB.
+PHP 8.2+, Laravel 11/12, Blade, Bootstrap 5.3 (CDN, butuh internet), MySQL/MariaDB, Laragon.
 
 ## Instalasi di Laragon (Windows)
 1. Buat proyek Laravel baru:
