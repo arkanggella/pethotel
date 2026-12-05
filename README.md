@@ -2,6 +2,9 @@
 
 Pet Hotel adalah Aplikasi web manajemen penitipan hewan peliharaan dan layanan grooming berbasis Laravel.
 
+Aplikasi ini dirancang untuk mempermudah proses pengelolaan layanan penitipan hewan peliharaan secara digital. 
+
+## Deskripsi Aplikasi
 Sistem ini dirancang untuk membantu pengelolaan data pemilik, data hewan, serta revervasi penitipan hewan dalam satu aplikasi. Dengan adanya sistem ini, pengelolaan informasi diharapkan menjadi lebih mudah, terstruktur, dan efisien.
 
 ## Fitur Utama
