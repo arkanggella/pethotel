@@ -3,12 +3,14 @@
 Aplikasi web manajemen penitipan hewan peliharaan (Pet Hotel) dan layanan grooming berbasis Laravel.
 
 ## Fitur Utama
-- **Login & Logout** (session Laravel) dengan dua peran: `admin` dan `pengasuh`.
-- **Halaman utama `/`**: otomatis ke Dashboard (sudah login) atau Login (belum login).
-- **CRUD Pemilik, Hewan, Reservasi** lengkap dengan validasi (pesan error Bahasa Indonesia), pencarian, dan pagination.
-- **Reservasi**: validasi bentrok nomor kandang, total biaya otomatis (`tarif paket × jumlah malam + grooming`), filter status, check-out satu klik.
-- **Dashboard**: jumlah pemilik, hewan, hewan menginap, jadwal check-in mendatang, perlu check-out, pendapatan.
-- **Hak akses**: `admin` & `pengasuh` boleh tambah/ubah/check-out; **hanya `admin` yang boleh menghapus** (middleware `role:admin` + `Gate 'admin'`).
+## Fitur Utama
+Aplikasi PetHotel memiliki beberapa fitur utama, yaitu:
+1. **LOGIN**, digunakan untuk masuk ke dalam sistem sesuai dengan akun pengguna (`admin` dan `pengasuh`).
+2. **DASHBOARD**, sebagai tampilan halaman utama aplikasi setelah pengguna berhasil login.
+3. **DATA PEMILIK**, digunakan untuk mengelola informasi pemilik hewan.
+4. **DATA HEWAN**, digunakan untuk mengelola informasi hewan peliharaan.
+5. **RESERVASI**, digunakan untuk mengelola data pemesanan atau penitipan hewan.
+6. **CHECKOUT**, digunakan untuk mengakses proses checkout reservasi.
 
 ## Teknologi
 PHP 8.2+, Laravel 11/12, Blade, Bootstrap 5.3 (CDN, butuh internet), MySQL/MariaDB.
