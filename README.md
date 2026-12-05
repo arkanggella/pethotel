@@ -61,3 +61,6 @@ PHP 8.2+, Laravel 11/12, Blade, Bootstrap 5.3 (CDN, butuh internet), MySQL/Maria
 ## Anggota Kelompok
 - **Nama Anggota 1:** Muhammad Yakhsan Raditya (10124007)
 - **Nama Anggota 2:** Arkanggella Mawia Faan/Sasior (10124040)
+
+## Lisensi
+Aplikasi ini dikembangkan untuk memenuhi tugas mata kuliah Penerapan Teknologi Internet dosen pengampu Donny Reza M.Kom menggunakan Laravel.
