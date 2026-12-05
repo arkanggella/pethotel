@@ -1,6 +1,8 @@
 # Pet Hotel & Grooming
 
-Aplikasi web manajemen penitipan hewan peliharaan (Pet Hotel) dan layanan grooming berbasis Laravel.
+Pet Hotel adalah Aplikasi web manajemen penitipan hewan peliharaan dan layanan grooming berbasis Laravel.
+
+Sistem ini dirancang untuk membantu pengelolaan data pemilik, data hewan, serta revervasi penitipan hewan dalam satu aplikasi. Dengan adanya sistem ini, pengelolaan informasi diharapkan menjadi lebih mudah, terstruktur, dan efisien.
 
 ## Fitur Utama
 1. **LOGIN**: digunakan untuk masuk ke dalam sistem sesuai dengan akun pengguna (`admin` dan `pengasuh`).
